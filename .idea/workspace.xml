@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6e774c6e-422f-4feb-b8da-31813daaaeba" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/AdapterTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/DrawManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/ImageCreator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/ImageCreatorAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/ImageGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Adapter/NewImageCreatorAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Apple.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Brand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/CirclePhone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/FoldPhone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Phone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/PhoneClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Samsung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/SlidePhone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Sony.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/UprightPhone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Bridging/Vivo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/CarBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/CarDirector.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/SedanBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Builder/TruckBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/CustomerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/DevelopmentSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/JuniorStaffSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/SeniorManagerSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/SupportHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/ChainOfResponsibility/SupportTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/AbstractReceiver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/AirCon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/Command.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/CommandClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/CommandOff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/CommandOn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/Light.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/MicroWave.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/Receiver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/Remote.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/SoundSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Command/TV.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/BiologyGroup.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/ChemistryGroup.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/CompanyManagement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/CompanyManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/CompositeClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/PhysicsGroup.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/ScienceDepartment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Composite/TopEducation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/Cappuccino.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/ChocolateDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/Coffee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/DecoratorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/Drink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/DrinkDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/Expresso.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/FlatWhite.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/LongBlack.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/MilkDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/SoyDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Decorator/SugarDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/DependencyInversion/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/DependencyInversion/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/DvdPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/HomeTheater.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/Light.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/Projector.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/SoundSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Facade/TheaterClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/AbstractFactory/CaliforniaFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/AbstractFactory/NewYorkFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/AbstractFactory/OrderPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/AbstractFactory/PizzaFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/AbstractFactory/PizzaStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/CaliforniaCheesePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/CaliforniaClassicPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/CaliforniaOrderPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/NewYorkCheesePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/NewYorkClassicPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/NewYorkOrderPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/OrderPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/Pizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/FactoryMethod/PizzaStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/CheesePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/ClassicPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/OrderPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/PepperPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/Pizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/PizzaStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Factory/SimpleFactory/SimpleFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/Card.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/CardClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/CardFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/Dice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/DisneyCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Flyweight/FlyweightDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/InterfaceSegregation/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/InterfaceSegregation/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/AddExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/Calculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/Expression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/InterpreterClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/SpringDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/SubExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/SymbolExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/VarExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/Computer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/ComputerInventoryManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/Department.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/ITDepartment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/ITDepartmentIterator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/IteratorClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/SalesDepartment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Iterator/SalesDepartmentIterator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/LiskovSubstitution/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/LiskovSubstitution/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/LoD/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/LoD/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Mediator/Airplane.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Mediator/AirportControlTower.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Mediator/CommercialAirplane.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Mediator/ControlTower.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Mediator/MediatorClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Memento/Caretaker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Memento/Hero.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Memento/Memento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Memento/MementoClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/Observer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/ObserverClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/PaymentHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/PurchaseService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/Subject.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/pattern/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/traditional/Payment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/traditional/PaymentHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/traditional/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/traditional/PurchaseService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Observer/traditional/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/OpenClose/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/OpenClose/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part1/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part1/PrototypeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part2/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part2/PrototypeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part3/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part3/PrototypeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part4/MyConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part4/MyDeepCloneConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Prototype/part4/PrototypeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/CglibAnotherFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/CglibFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/PauseMethodInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/ProxyClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/ScheduleCallbackFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/ScheduleMethodInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/ScheduledJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/CGLIBProxy/ServiceScheduledJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/JDKProxy/JDKProxyClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/JDKProxy/ProxyFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/JDKProxy/ScheduledJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/dynamic/JDKProxy/ServiceScheduleJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/statics/ScheduledJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/statics/ScheduledProxy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/statics/ServiceScheduledJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Proxy/statics/StaticProxyClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/SingleResponsibility/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/SingleResponsibility/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Singleton/test1/SingletonTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Singleton/test2/SingletonTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Singleton/test3/SingletonTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/one/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/CompleteState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/InvoiceState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/PaidState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/ReceiptState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/State.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/StateClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/State/two/UnpaidState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/BitcointGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/CreditcardGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/PaymentGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/PaypalGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Strategy/StrategyClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Template/AbstractWebSpider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Template/ImageWebSpider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Template/TemplateClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Template/TextWebSpider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Template/VideoWebSpider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/Action.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/Cart.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/Computer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/DataProcessAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/Element.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/ShopDetailAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/topedu/Visitor/VisitorClient.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "spiritsword89"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/spiritsword89/design-pattern-course.git",
+    "accountId": "45c6702b-0369-4ef8-a6aa-c6785923f085"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2lPSioPSwWxQDqbscDXCxP31irq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AdapterTest.executor": "Run",
+    "Application.CardClient.executor": "Run",
+    "Application.Client.executor": "Run",
+    "Application.CommandClient.executor": "Run",
+    "Application.CompositeClient.executor": "Run",
+    "Application.CustomerService.executor": "Run",
+    "Application.DecoratorTest.executor": "Run",
+    "Application.Demo1.executor": "Run",
+    "Application.Demo2.executor": "Run",
+    "Application.FlyweightDemo.executor": "Run",
+    "Application.InterpreterClient.executor": "Run",
+    "Application.IteratorClient.executor": "Run",
+    "Application.JDKProxyClient.executor": "Run",
+    "Application.MediatorClient.executor": "Run",
+    "Application.MementoClient.executor": "Run",
+    "Application.ObserverClient.executor": "Run",
+    "Application.PhoneClient.executor": "Run",
+    "Application.PizzaStore.executor": "Run",
+    "Application.PrototypeTest.executor": "Run",
+    "Application.ProxyClient.executor": "Run",
+    "Application.SingletonTest.executor": "Run",
+    "Application.SpringDemo.executor": "Run",
+    "Application.SpringbootDemo.executor": "Run",
+    "Application.StateClient.executor": "Run",
+    "Application.StaticProxyClient.executor": "Run",
+    "Application.StrategyClient.executor": "Run",
+    "Application.TemplateClient.executor": "Run",
+    "Application.TheaterClient.executor": "Run",
+    "Application.VisitorClient.executor": "Run",
+    "Application.com.topedu.DependencyInversion.Demo1.executor": "Run",
+    "Application.com.topedu.DependencyInversion.Demo2.executor": "Run",
+    "Application.com.topedu.Factory.AbstractFactory.PizzaStore.executor": "Run",
+    "Application.com.topedu.Factory.FactoryMethod.PizzaStore.executor": "Run",
+    "Application.com.topedu.LiskovSubstitution.Demo1.executor": "Run",
+    "Application.com.topedu.LiskovSubstitution.Demo2.executor": "Run",
+    "Application.com.topedu.Prototype.part3.PrototypeTest.executor": "Run",
+    "Application.com.topedu.Prototype.part4.PrototypeTest.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Artifacts",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.31990796",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.SpringDemo">
+    <configuration name="CustomerService" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.topedu.ChainOfResponsibility.CustomerService" />
+      <module name="Design-Pattern-Course" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.topedu.ChainOfResponsibility.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.topedu.Interpreter.SpringDemo" />
+      <module name="Design-Pattern-Course" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.topedu.Interpreter.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringbootDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.topedu.ChainOfResponsibility.SpringbootDemo" />
+      <module name="Design-Pattern-Course" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.topedu.ChainOfResponsibility.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StateClient" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.topedu.State.two.StateClient" />
+      <module name="Design-Pattern-Course" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.topedu.State.two.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrategyClient" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.topedu.Strategy.StrategyClient" />
+      <module name="Design-Pattern-Course" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.topedu.Strategy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.SpringDemo" />
+      <item itemvalue="Application.SpringbootDemo" />
+      <item itemvalue="Application.CustomerService" />
+      <item itemvalue="Application.StrategyClient" />
+      <item itemvalue="Application.StateClient" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.SpringDemo" />
+        <item itemvalue="Application.SpringbootDemo" />
+        <item itemvalue="Application.CustomerService" />
+        <item itemvalue="Application.StrategyClient" />
+        <item itemvalue="Application.StateClient" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-IU-252.23892.409" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6e774c6e-422f-4feb-b8da-31813daaaeba" name="Changes" comment="" />
+      <created>1725080348081</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1725080348081</updated>
+      <workItem from="1725080349161" duration="5248000" />
+      <workItem from="1725161125097" duration="503000" />
+      <workItem from="1725260991987" duration="4446000" />
+      <workItem from="1725370486664" duration="204000" />
+      <workItem from="1725370840864" duration="112000" />
+      <workItem from="1725537508172" duration="3501000" />
+      <workItem from="1725630541843" duration="1459000" />
+      <workItem from="1725708610865" duration="2248000" />
+      <workItem from="1725798933282" duration="3751000" />
+      <workItem from="1725868178339" duration="81000" />
+      <workItem from="1725970726728" duration="3619000" />
+      <workItem from="1726365198439" duration="115000" />
+      <workItem from="1726375957610" duration="6416000" />
+      <workItem from="1726401502905" duration="2869000" />
+      <workItem from="1726470957340" duration="95000" />
+      <workItem from="1726490576531" duration="583000" />
+      <workItem from="1726657440082" duration="3621000" />
+      <workItem from="1726749586986" duration="3837000" />
+      <workItem from="1726880396607" duration="19000" />
+      <workItem from="1726881940675" duration="3977000" />
+      <workItem from="1727079074574" duration="9000" />
+      <workItem from="1727092762609" duration="2932000" />
+      <workItem from="1727175246282" duration="646000" />
+      <workItem from="1727176658387" duration="7596000" />
+      <workItem from="1727259525990" duration="5810000" />
+      <workItem from="1727312849307" duration="11000" />
+      <workItem from="1727327045589" duration="2744000" />
+      <workItem from="1727354340930" duration="301000" />
+      <workItem from="1727483239708" duration="74000" />
+      <workItem from="1727488027124" duration="6392000" />
+      <workItem from="1727518679044" duration="2503000" />
+      <workItem from="1727565973411" duration="1441000" />
+      <workItem from="1727593218726" duration="1486000" />
+      <workItem from="1727685139836" duration="2678000" />
+      <workItem from="1727853910188" duration="4620000" />
+      <workItem from="1728092685898" duration="9066000" />
+      <workItem from="1728177637181" duration="15000" />
+      <workItem from="1728567955296" duration="2521000" />
+      <workItem from="1728695343019" duration="6771000" />
+      <workItem from="1728822627401" duration="10000" />
+      <workItem from="1728992557818" duration="16000" />
+      <workItem from="1728992719952" duration="944000" />
+      <workItem from="1728993790668" duration="1035000" />
+      <workItem from="1754576663189" duration="160000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/com/topedu/Composite/CompanyManagement.java</url>
+          <line>5</line>
+          <properties class="com.topedu.Composite.CompanyManagement" method="printNameAndDescription">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/topedu/Interpreter/VarExpression.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
